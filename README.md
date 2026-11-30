@@ -27,11 +27,11 @@ I build practical AI-powered products across the interface, API, data, and expla
 <!-- PROFILE:GENERATED:START -->
 ## Live profile signal
 
-**13** public repositories · **3** stars · **0** forks
+**14** public repositories · **3** stars · **0** forks
 
 **Focus:** Building practical full-stack products and learning how to contribute well to open source.
 
-<sub>Public GitHub snapshot refreshed 2026-11-23. Activity metrics are evidence, not the identity.</sub>
+<sub>Public GitHub snapshot refreshed 2026-11-30. Activity metrics are evidence, not the identity.</sub>
 <!-- PROFILE:GENERATED:END -->
 
 ## `01` / SELECTED WORK
